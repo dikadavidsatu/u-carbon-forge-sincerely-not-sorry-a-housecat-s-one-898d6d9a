@@ -9,12 +9,14 @@ https://make.fun/bounty/u-carbon-forge-sincerely-not-sorry-a-housecat-s-one-898d
 
 ## The apology
 
-> I am sorry you left a full cup of coffee exactly where my tail has right of way, and I trust you have learned your lesson, because I certainly have not.
+> I am sorry you left a full cup of coffee on the desk beside your keyboard, exactly where my tail has right of way, and I trust you have learned your lesson, because I certainly have not.
 
-One sentence, 152 characters. It opens like an apology and immediately hands
+One sentence, 186 characters. It opens like an apology and immediately hands
 the blame to the human: the human left the cup, the cat's tail merely has
 right of way wherever it goes — a concrete piece of feline logic no other
-pet could claim. The cat stays in the judge's seat ("I trust you have
+pet could claim. The cup's spot is now named outright — on the desk beside
+the keyboard, the exact place the coffee ends up — so the apology points at
+the crime scene instead of gesturing at it. The cat stays in the judge's seat ("I trust you have
 learned your lesson"), offers no repair, and lands the joke in the last
 few words: it has learned nothing and will do it again. No stock cat line.
 
