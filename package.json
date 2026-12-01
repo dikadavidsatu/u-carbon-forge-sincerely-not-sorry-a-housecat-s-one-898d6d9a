@@ -1,0 +1,15 @@
+{
+  "name": "u-carbon-forge-sincerely-not-sorry-a-housecat-s-one-898d6d9a",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "One-line unapologetic housecat apology for a coffee spill (make.fun entry)",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22.18"
+  },
+  "main": "main.ts",
+  "scripts": {
+    "start": "node main.ts"
+  }
+}
